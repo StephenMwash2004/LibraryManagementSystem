@@ -1,0 +1,143 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Container */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 40px auto;
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #2c3e50;
+}
+
+/* Search Input */
+input[type="text"] {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+/* Genre Select */
+select {
+  width: 250px;
+  padding: 10px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 30px;
+}
+
+/* Grid */
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* Book Card */
+.book-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,.08);
+  transition: .3s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,.15);
+}
+
+.book-card h2 {
+  color: #1976d2;
+  margin-bottom: 15px;
+}
+
+.book-card p {
+  margin: 8px 0;
+}
+
+.book-card strong {
+  color: #222;
+}
+
+/* Button / Link */
+.book-card a,
+.back-link {
+  display: inline-block;
+  margin-top: 15px;
+  text-decoration: none;
+  background: #1976d2;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 6px;
+  transition: .3s;
+}
+
+.book-card a:hover,
+.back-link:hover {
+  background: #125aa0;
+}
+
+/* Book Detail */
+.book-detail {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,.08);
+}
+
+.book-detail h1 {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.book-detail p {
+  margin: 12px 0;
+  font-size: 18px;
+}
+
+/* Loading/Error */
+.loading,
+.error,
+.empty {
+  text-align: center;
+  font-size: 20px;
+  margin-top: 40px;
+  color: #555;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    width: 95%;
+  }
+
+  select {
+    width: 100%;
+  }
+
+  .book-detail {
+    padding: 20px;
+  }
+}
